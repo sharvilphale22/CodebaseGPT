@@ -1,9 +1,0 @@
-fastapi
-uvicorn[standard]
-requests
-python-dotenv
-chromadb
-sentence-transformers
-tree-sitter
-tree-sitter-javascript
-networkx
