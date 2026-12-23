@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+env/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# ChromaDB
+chroma_db/
+test_chroma_db/
+test_embedding_chroma_db/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+
+# Temporary files
+*.zip
